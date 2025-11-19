@@ -1,0 +1,2 @@
+# A-High-Secundum-Atrial-Septal-Defect-Mimicking-a-Sinus-Venosus-ASD-on-Pre-operative-Imaging
+A 5-year-old boy was suspected to have sinus venosus ASD based on echo and CT imaging, but surgical findings revealed only a high-positioned secundum ASD without PAPVC. This case highlights the diagnostic challenges in differentiating ASD subtypes and underscores the importance of correlating imaging findings with intraoperative anatomy.
